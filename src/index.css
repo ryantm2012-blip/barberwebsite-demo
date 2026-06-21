@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom Premium Gold Palette */
+  --color-gold-50: #fdfbf7;
+  --color-gold-100: #fbf6e3;
+  --color-gold-200: #f4eab9;
+  --color-gold-300: #ead884;
+  --color-gold-400: #ddbf51;
+  --color-gold-500: #d4af37;
+  --color-gold-600: #b89326;
+  --color-gold-700: #93711b;
+  --color-gold-800: #6e5114;
+  --color-gold-900: #49330d;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0b0b0b;
+  color: #f9f9f9;
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4af37;
+  border-radius: 9999px;
+  border: 2px solid #000;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b89326;
+}
+
+/* Custom micro utility for radial/linear luxury shades */
+.bg-gradient-radial {
+  background-image: radial-gradient(var(--tw-gradient-stops));
+}
+
+/* Text selections */
+::selection {
+  background-color: #d4af37;
+  color: #000;
+}

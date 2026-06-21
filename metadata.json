@@ -1,0 +1,6 @@
+{
+  "name": "UrbanTrim",
+  "description": "Cape Town's premium luxury barber shop combining traditional barbering with modern style. Experience precision cuts, beard grooming, and hot towel shaves in a sophisticated, masculine atmosphere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
